@@ -1,0 +1,34 @@
+{
+  "name": "agent-ready-level5-checklist",
+  "version": "1.0.0",
+  "description": "Level 1-5 Agent-Native Website Checklist and zero-dependency CLI verifier for robots Content-Signal, llms.txt, Markdown negotiation, MCP, A2A, Agent Skills SHA-256 digests, and DNS-AID.",
+  "type": "module",
+  "bin": {
+    "check-agent-ready": "./bin/check-agent-ready.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/checker.test.mjs"
+  },
+  "keywords": [
+    "agent-ready",
+    "level-5",
+    "mcp",
+    "a2a",
+    "llms-txt",
+    "dns-aid",
+    "dnssec",
+    "content-signal",
+    "aeo",
+    "geo"
+  ],
+  "author": "The Future Studio Agency, LLC <info@thefuturestudio.online>",
+  "license": "MIT",
+  "homepage": "https://thefuturestudio.online/developers/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Thefuturestudio/agent-ready-level5-checklist.git"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}

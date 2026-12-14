@@ -210,7 +210,8 @@ export async function auditSite(inputUrl, options = {}) {
   try {
     const cardRes = await fetchWithTimeout(fetchImpl, `${origin}/.well-known/mcp/server-card.json`);
     const card = cardRes.ok ? await cardRes.json() : null;
-    const endpoint = card?.transport?.endpoint || card?.endpoint || `${origin}/mcp`;
+    const rawEndpoint = card?.transport?.endpoint || card?.endpoint || "/mcp";
+    const endpoint = rawEndpoint ? new URL(rawEndpoint, origin).href : `${origin}/mcp`;
     let rpcOk = false;
     let proto = "";
     if (cardRes.ok && endpoint) {
